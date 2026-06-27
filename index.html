@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 9th Monthsary, Akii</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Work+Sans:wght@300;400;500;600&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- floating petals layer, ambient, behind everything -->
+<div class="petal-field" id="petalField" aria-hidden="true"></div>
+
+<!-- background music: drop your own file at audio/song.mp3 -->
+<audio id="bgMusic" loop preload="auto">
+  <source src="to_the_bone_bgm.mp3" type="audio/mpeg">
+</audio>
+<button class="music-toggle" id="musicToggle" aria-label="Play background music" aria-pressed="false">
+  <span class="music-icon music-icon--play">▶</span>
+  <span class="music-icon music-icon--bars" aria-hidden="true">
+    <span></span><span></span><span></span>
+  </span>
+</button>
+
+<!-- ===================== GATE ===================== -->
+<section class="gate" id="gate">
+  <div class="gate-inner">
+    <p class="eyebrow">For you, My Wifey Akii</p>
+    <h1 class="gate-title">I made you<br>something small</h1>
+    <button class="daisy-button" id="gateDaisy" aria-label="Pull the daisy to open">
+      <svg viewBox="0 0 120 120" class="daisy-svg">
+        <g class="petals">
+          <ellipse cx="60" cy="28" rx="11" ry="24" class="petal"/>
+          <ellipse cx="60" cy="92" rx="11" ry="24" class="petal"/>
+          <ellipse cx="28" cy="60" rx="24" ry="11" class="petal"/>
+          <ellipse cx="92" cy="60" rx="24" ry="11" class="petal"/>
+          <ellipse cx="37" cy="37" rx="11" ry="24" class="petal" transform="rotate(45 37 37)"/>
+          <ellipse cx="83" cy="83" rx="11" ry="24" class="petal" transform="rotate(45 83 83)"/>
+          <ellipse cx="83" cy="37" rx="11" ry="24" class="petal" transform="rotate(-45 83 37)"/>
+          <ellipse cx="37" cy="83" rx="11" ry="24" class="petal" transform="rotate(-45 37 83)"/>
+        </g>
+        <circle cx="60" cy="60" r="14" class="daisy-center"/>
+      </svg>
+    </button>
+    <p class="gate-hint">Pull a petal to open</p>
+  </div>
+</section>
+
+<main id="mainContent" class="main-content">
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+    <div class="hero-photo-wrap">
+      <video class="hero-photo" autoplay muted loop playsinline preload="auto" poster="images/4.png">
+        <source src="9thhero_video.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="hero-text">
+      <p class="eyebrow eyebrow--light">Nine Months Today</p>
+      <h1 class="hero-title">Happy 9th<br>Monthsary, Akii.<br><em>In every mile, we remained.</em></h1>
+      <p class="hero-sub">A TikTok live, a Ranked game invite, and Nine months of choosing each other anyway —<br>across every kilometer between Iloilo and Davao.</p>
+      <div class="scroll-cue">
+        <span>Scroll, Akii</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ORIGIN ===================== -->
+  <section class="origin" id="origin">
+    <div class="origin-frame reveal">
+      <div class="phone-mock">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <div class="live-badge">LIVE</div>
+          <div class="live-viewers">Looking for teammates...</div>
+          <div class="live-glow"></div>
+        </div>
+      </div>
+    </div>
+    <div class="origin-text reveal">
+      <p class="eyebrow">How it started</p>
+      <h2 class="section-title">I just wanted<br>a teammate.</h2>
+      <p class="body-text">
+        I went on TikTok Live looking for randoms to play ranked game with — that's it, that was the whole plan. Then I found yours. You flexed your account at me like I was supposed to be impressed (I was). You invited me in for a game. Then another. Then another.
+      </p>
+      <p class="body-text">
+        I didn't notice it happening. There was no big moment, no fireworks — just a slow thing where checking if you were live became part of my night, and then became the only way I could fall asleep. Nine months later I still don't really know how a ranked match turned into this. I just know I'm glad it did.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== HONEST ===================== -->
+  <section class="honest" id="honest">
+    <div class="honest-inner reveal">
+      <p class="eyebrow eyebrow--light">The part I won't skip</p>
+      <h2 class="section-title section-title--light">The butterflies left.<br>We stayed anyway.</h2>
+      <p class="body-text body-text--light">
+        I'm not going to pretend these nine months were soft the whole way through. The sparks that got us here quietly faded somewhere around month four or five, and what replaced them wasn't always pretty — it was misunderstandings we let sit too long, attention we both forgot to give because work ate the day, money worries neither of us asked for, and an entire sea between Iloilo and Davao that doesn't care how much we miss each other.
+      </p>
+      <p class="body-text body-text--light">
+        There were nights we fought about things that weren't really about those things. There were weeks I know I made you feel like you came second to my work, and I'm sorry for every one of them. Long distance doesn't forgive laziness, and for a while, I was lazy with you when you deserved better.
+      </p>
+      <p class="body-text body-text--light">
+        I'm telling you this part because I don't want this site to lie to you. The truth is love struggles are still love. We're still here. That has to mean something.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== CHOICE ===================== -->
+  <section class="choice" id="choice">
+    <div class="choice-inner reveal">
+      <p class="eyebrow">Why i'm still here</p>
+      <h2 class="section-title">I'm not waiting<br>for it to be easy.</h2>
+      <p class="body-text">
+        I'm working right now on the plan we talked about — the one where the distance stops being permanent. I won't put every detail of it here because some things are just ours, but I want you to know it's not a someday I say to make you feel better. It's a Tuesday-night, after-work, still-tired kind of effort. It's real, and it's for us.
+      </p>
+      <p class="body-text">
+        Until then — every message, every call, every time I show up live just to watch you talk about your day, that's me choosing you on purpose. Not because the butterflies told me to. Because I decided to.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== GALLERY ===================== -->
+  <section class="gallery" id="gallery">
+    <p class="eyebrow reveal">Us, collected</p>
+    <h2 class="section-title gallery-title reveal">Nine months,<br>kept like polaroids.</h2>
+
+    <div class="polaroid-wall">
+      <figure class="polaroid p1 reveal reveal--stagger" style="--reveal-delay:0s">
+        <img src="images/7.jpg" alt="A quiet moment together">
+        <figcaption>The quiet ones are my favorite</figcaption>
+      </figure>
+      <figure class="polaroid p2 reveal reveal--stagger" style="--reveal-delay:0.08s">
+        <img src="images/IMG_20260204_153005_592.jpg" alt="Standing together at night">
+        <figcaption>Finally, same timezone &amp; same street</figcaption>
+      </figure>
+      <figure class="polaroid p3 reveal reveal--stagger" style="--reveal-delay:0.16s">
+        <img src="images/Gemini_Generated_Image_l7zf2nl7zf2nl7zf.png" alt="Riding together at night">
+        <figcaption>Ride or die, literally</figcaption>
+      </figure>
+      <figure class="polaroid p4 reveal reveal--stagger" style="--reveal-delay:0.24s">
+        <img src="images/Messenger_creation_99E86F55-3CD9-4617-87FA-36214AEE54CE.png" alt="Mirror selfie with fairy lights">
+        <figcaption>Your room, my favorite background</figcaption>
+      </figure>
+      <figure class="polaroid p5 reveal reveal--stagger" style="--reveal-delay:0.32s">
+        <img src="images/Messenger_creation_E921F017-69C0-42B2-8872-83C9A76061BC.jpeg" alt="Dressed up together">
+        <figcaption>Dressed up for no reason but us</figcaption>
+      </figure>
+      <figure class="polaroid p6 reveal reveal--stagger" style="--reveal-delay:0.4s">
+        <img src="images/10.png" alt="Close portrait together">
+        <figcaption>Proof this was never just a screen</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===================== THINGS SHE LOVES ===================== -->
+  <section class="loves" id="loves">
+    <p class="eyebrow reveal">Things i pay attention to</p>
+    <h2 class="section-title reveal">because loving you<br>means knowing this:</h2>
+
+    <div class="loves-grid">
+      <button class="love-card reveal reveal--stagger" id="daisyCard" aria-expanded="false" style="--reveal-delay:0s">
+        <div class="love-icon">
+          <svg viewBox="0 0 120 120" class="daisy-svg daisy-svg--small">
+            <g class="petals">
+              <ellipse cx="60" cy="28" rx="11" ry="24" class="petal"/>
+              <ellipse cx="60" cy="92" rx="11" ry="24" class="petal"/>
+              <ellipse cx="28" cy="60" rx="24" ry="11" class="petal"/>
+              <ellipse cx="92" cy="60" rx="24" ry="11" class="petal"/>
+              <ellipse cx="37" cy="37" rx="11" ry="24" class="petal" transform="rotate(45 37 37)"/>
+              <ellipse cx="83" cy="83" rx="11" ry="24" class="petal" transform="rotate(45 83 83)"/>
+              <ellipse cx="83" cy="37" rx="11" ry="24" class="petal" transform="rotate(-45 83 37)"/>
+              <ellipse cx="37" cy="83" rx="11" ry="24" class="petal" transform="rotate(-45 37 83)"/>
+            </g>
+            <circle cx="60" cy="60" r="14" class="daisy-center"/>
+          </svg>
+        </div>
+        <p class="love-label">Her daisies</p>
+        <p class="love-reveal">You'll deny it, but you check every daisy we pass like it owes you something. I will never stop pointing them out to you, even from this far away.</p>
+      </button>
+
+      <button class="love-card reveal reveal--stagger" id="mcdoCard" aria-expanded="false" style="--reveal-delay:0.12s">
+        <div class="love-icon love-icon--mcdo">🥪</div>
+        <p class="love-label">Mcdo Chicken Sandwich</p>
+        <p class="love-reveal">The way your whole mood resets after one bite of that sandwich is the funniest, most endearing thing about you. One day I'm buying you that sandwich in person, no delivery app in between us.</p>
+      </button>
+
+    </div>
+  </section>
+
+  <!-- ===================== DISTANCE ===================== -->
+  <section class="distance" id="distance">
+    <p class="eyebrow eyebrow--light reveal">Where we are</p>
+    <h2 class="section-title section-title--light reveal">Two islands,<br>One signal.</h2>
+    <div class="map-row reveal">
+      <div class="city">
+        <p class="city-name">Iloilo</p>
+        <p class="city-tag">Me</p>
+      </div>
+      <div class="map-line">
+        <svg viewBox="0 0 300 40" class="line-svg">
+          <path d="M5 20 Q150 -10 295 20" class="dashed-path"/>
+        </svg>
+        <div class="heart-on-line">♡</div>
+      </div>
+      <div class="city">
+        <p class="city-name">Davao City</p>
+        <p class="city-tag">You</p>
+      </div>
+    </div>
+    <p class="distance-note reveal">A few hundred kilometers of sea, one phone screen, zero excuses to stop trying.</p>
+  </section>
+
+  <!-- ===================== LETTER ===================== -->
+  <section class="letter" id="letter">
+    <div class="letter-paper reveal">
+      <p class="letter-date">9th monthsary</p>
+      <p class="letter-greeting">Akii,</p>
+      <p class="letter-body">
+        Nine months ago I joined a stranger's live to find a ranked teammate. I found you instead, and somehow that accident turned into the realest thing in my life. We've had quiet nights and we've had hard ones — nights the distance felt unfair, and days I know I didn't show up the way you needed. I'm not perfect at this. But I'm not going anywhere either.
+      </p>
+      <p class="letter-body">
+        I'm working on us getting closer — not just in the way we talk about the future, but in the very real, very unglamorous way of actually building toward it. You don't have to wait quietly. You're allowed to ask me how it's going, anytime.
+      </p>
+      <p class="letter-body">
+        Pull the last daisy below. You already know what it's going to say — it's always going to say that.
+      </p>
+      <button class="daisy-button daisy-button--final" id="finalDaisy" aria-label="Pull the final daisy">
+        <svg viewBox="0 0 120 120" class="daisy-svg">
+          <g class="petals">
+            <ellipse cx="60" cy="28" rx="11" ry="24" class="petal"/>
+            <ellipse cx="60" cy="92" rx="11" ry="24" class="petal"/>
+            <ellipse cx="28" cy="60" rx="24" ry="11" class="petal"/>
+            <ellipse cx="92" cy="60" rx="24" ry="11" class="petal"/>
+            <ellipse cx="37" cy="37" rx="11" ry="24" class="petal" transform="rotate(45 37 37)"/>
+            <ellipse cx="83" cy="83" rx="11" ry="24" class="petal" transform="rotate(45 83 83)"/>
+            <ellipse cx="83" cy="37" rx="11" ry="24" class="petal" transform="rotate(-45 83 37)"/>
+            <ellipse cx="37" cy="83" rx="11" ry="24" class="petal" transform="rotate(-45 37 83)"/>
+          </g>
+          <circle cx="60" cy="60" r="14" class="daisy-center"/>
+        </svg>
+      </button>
+      <p class="final-message" id="finalMessage">she loves me.</p>
+      <p class="letter-sign">— Akii, yours, still figuring it out, still choosing you.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Made with my tired laptop and nine months of meaning it.</p>
+  </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
